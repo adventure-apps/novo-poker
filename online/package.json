@@ -1,0 +1,11 @@
+{
+  "name": "novo-poker-sunucu",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Novo Poker online sunucusu (kendi makinemizde)",
+  "main": "sunucu.mjs",
+  "scripts": { "start": "node sunucu.mjs" },
+  "dependencies": { "ws": "^8.18.0" },
+  "engines": { "node": ">=18" }
+}
